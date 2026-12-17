@@ -1,0 +1,97 @@
+{
+  "id": "FA84AC26-3561-48B4-A70E-3D3B4C8A0C35",
+  "title": "可灵4.5动漫教程-分章修订",
+  "time": 100.7,
+  "chapters": [
+    {
+      "name": "开场与自我介绍",
+      "tracks": {
+        "黄白照片（可替换）": 1,
+        "配画": 8,
+        "口播字幕": 12,
+        "黄白配音": 5
+      }
+    },
+    {
+      "name": "1.定风格",
+      "tracks": {
+        "黄白照片（可替换）": 1,
+        "配画": 3,
+        "口播字幕": 7,
+        "黄白配音": 3
+      }
+    },
+    {
+      "name": "2.选模型",
+      "tracks": {
+        "黄白照片（可替换）": 1,
+        "配画": 8,
+        "口播字幕": 18,
+        "黄白配音": 5
+      }
+    },
+    {
+      "name": "3.参考图",
+      "tracks": {
+        "黄白照片（可替换）": 1,
+        "配画": 5,
+        "口播字幕": 13,
+        "黄白配音": 3
+      }
+    },
+    {
+      "name": "结尾",
+      "tracks": {
+        "黄白照片（可替换）": 1,
+        "配画": 2,
+        "口播字幕": 10,
+        "黄白配音": 3
+      }
+    }
+  ],
+  "source": {
+    "黄白静帧.png": "a17891848d5751a3c462b9deb5aeebcce5ea4995dc6e877654737f194ec75891",
+    "open.mp4": "c8d3daa723193449734370aaa7cd34bd450b324b4bfe3c560c3ec864a0928317",
+    "hook.mp4": "4740d13d71064ccf75032d577452e27f5433c0ecc5396b5ddfcab9ca81d88a1b",
+    "ice.mp4": "330d4309c63daa570d12b9f9b8efb30a176d792caa948e9293b2c39527eb3347",
+    "反例1.mp4": "360cfca7521c30f1e9fbd554ab79dbafa3e5a302330793a0b7654215d2664015",
+    "反例2.mp4": "35643bb31f6b63c51591b0c09ee437271a060251bfb166f03cb13616cc2b0fc1",
+    "步骤1.png": "c274fd46e48326ff73c6e0cf2025adb413fe9fe2b60dcfea369549c97b2e51dc",
+    "步骤2.png": "ce750d1d0156ac8f8ab8fa6c72b781e5a735bb94e47fd51297984116dbfc287d",
+    "步骤3.png": "7abdf3572982b810f72e59cf334aea97a569ab0c66c69729ec898cc3bba8a917",
+    "01.wav": "0f12878509d76a4e4ed46ba3723157f018f9bd9abcb4e73dbc4e3f2f63ccfba7",
+    "02.wav": "3c4230261c1a0a07d94b6c1c585efe80f4b2db07a2471ee053e1f66f8c5ec79a",
+    "03.wav": "e20db1979aadecbbc73b09b9d1157c077bb0ff6f758fd85205748bee12ec8ddd",
+    "04.wav": "b9eb9ff517673242ae0ba658d2a81d4d51a598c9fc45eccd85d22cd3802d4bdc",
+    "05.wav": "d97aa3c29ab6cb305e5ca8d3985be5ec4a37379e49ba13c06f84f1b5d879bf0f",
+    "bad.mp4": "39c87fcf077f5925fd349df7b7b8d890c398702da85b12c47548c73235a3d6cd",
+    "ink.mp4": "97b3451126379eb9bdb71a14e409b228dbd2c216984f0e3237d3a122698b753c",
+    "style.mp4": "126ffe2c47ff456c91d0c38835180777c59aa01db9821439eb37f6fafb394d0b",
+    "06.wav": "ab257953eade36e35e9ddb316f7448717b100c956dfd97b008629e04f50b3e78",
+    "07.wav": "5e3c8a13d5def1620ad9969ee74af7d130bcc600dfa7111538964ddf5d4e14f9",
+    "08.wav": "a7007f82f1bae40b26122c8415899f68629b680c824ec31d852bf03e9e86695c",
+    "models.mp4": "cc1fd3125231a7da1bbdd1d463ba0f0342462a3acfeb7b4a7483d8db5b002958",
+    "U1.mp4": "405eaf2c863beea99a50683f90785dc1b2279110b1ddc35c71f73dfed481df03",
+    "这个锅我不背-1080p.mp4": "6aa6d2886ca9207f26cf1a27614f5ed72a36869fcb9b833694b2178c292db0fe",
+    "compare.mp4": "e18e906e8b76adfea982420e6630c49eae00b65668de92896ac6380cb84dee2d",
+    "fight.mp4": "6340168d07f8cfb91ad28af84147d7d06f55fab4aaffee6be0b53d72423df615",
+    "U2.mp4": "0782367ab3c59fb48724cc3e828753c29b0ea7bac5b8c8ff2eea334091a730b5",
+    "09.wav": "30372c605a4e2282678357f4e206877bf16bef3e6c07175db253854bff9d0b01",
+    "10.wav": "764a074a9dba626e1db25286e372fa75097db8247bf085d7dc5fe67b1ec99cc4",
+    "11.wav": "a62daeb0c65f6e034024ac59d6da832442d11ce1349867824bcf728b1e160047",
+    "12.wav": "3f522a9e8dad005eb2afff52e10785db23b9d7b6f146d989732b76afea641a3a",
+    "13.wav": "2764d6b50b461433b0bd8b831820edcec1a61b3484a3dca5ef8612c1859a7849",
+    "U3.mp4": "9f444972496820f7d92429787d7f3302b5f41563d69ed6dc0e95f79ce4a62dc4",
+    "拼图入框.mp4": "2e914e5fb077370d7b938a801181687eb7f870cd93e4ca50485298381589b83b",
+    "result.mp4": "05c084d2aceb099141d7c5335eb19b39783c959a3a047ffc6c66d6c31874bde8",
+    "U4.mp4": "646661c6cf9d0d7442ba2711f7240e579b6cddaf8664a7fa8b6726495b55e6aa",
+    "14.wav": "1ebec5c671ddda92145c41b813294b323905e8fd7396e122a9bb8af5e01ae840",
+    "15.wav": "4f0b534ab11160e9b5a0500007cf495bff1eab4e56d7b1d624a965949f434ecc",
+    "16.wav": "ef04de559e091749f1b351a6e20b4071a4a40554ea4f294188cec701eaa8f599",
+    "book.mp4": "79c7a39cc2754c8ae694813fd345c29eb7c47626f97c751e91491f920ffc60d7",
+    "close.mp4": "4351f6f09d9e08cd3f3741a3b696df73c701225994924d4664031618959a53fb",
+    "17.wav": "67e42026c7ba54dd1e8b1a2f22dd25e62e50ce7660d2f1350cc2217854b2cfda",
+    "18.wav": "2508e3bec7a6697ee930ba116a87c1857d34d383adfe01f6c11cbb1e2a8d6226",
+    "19.wav": "208ca4952ce8eea87a641d510847f77c6c4a9241dc003a9649e80191006a6d2d"
+  }
+}

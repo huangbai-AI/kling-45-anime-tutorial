@@ -1,0 +1,200 @@
+[
+  [
+    "tiptap ProseMirror",
+    {
+      "x": 511,
+      "y": 337,
+      "width": 974,
+      "height": 24,
+      "top": 337,
+      "right": 1485,
+      "bottom": 361,
+      "left": 511
+    },
+    "",
+    "rgb(249, 251, 252)",
+    "rgba(0, 0, 0, 0)",
+    "0px",
+    "none"
+  ],
+  [
+    "editor",
+    {
+      "x": 511,
+      "y": 337,
+      "width": 974,
+      "height": 24,
+      "top": 337,
+      "right": 1485,
+      "bottom": 361,
+      "left": 511
+    },
+    "14px / 24px \"PingFang SC\", arial, tahoma, \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+    "rgb(249, 251, 252)",
+    "rgba(0, 0, 0, 0)",
+    "0px",
+    "none"
+  ],
+  [
+    "editor-container kling-prompt-editor-container is-empty omni simplified omni-prompt-editor",
+    {
+      "x": 511,
+      "y": 337,
+      "width": 974,
+      "height": 24,
+      "top": 337,
+      "right": 1485,
+      "bottom": 361,
+      "left": 511
+    },
+    "14px / 24px \"PingFang SC\", Arial, Tahoma, \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+    "rgb(249, 251, 252)",
+    "rgba(0, 0, 0, 0)",
+    "12px",
+    "none"
+  ],
+  [
+    "prompt-editor-for-omni-wrapper",
+    {
+      "x": 511,
+      "y": 337,
+      "width": 974,
+      "height": 24,
+      "top": 337,
+      "right": 1485,
+      "bottom": 361,
+      "left": 511
+    },
+    "14px / 22.4px \"PingFang SC\", arial, tahoma, \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+    "rgb(249, 251, 252)",
+    "rgba(0, 0, 0, 0)",
+    "0px",
+    "none"
+  ],
+  [
+    "base-designer__prompt-section y-scrollable-without-bar base-designer__prompt-section--fixed",
+    {
+      "x": 511,
+      "y": 337,
+      "width": 974,
+      "height": 32,
+      "top": 337,
+      "right": 1485,
+      "bottom": 369,
+      "left": 511
+    },
+    "14px / 22.4px \"PingFang SC\", arial, tahoma, \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+    "rgb(249, 251, 252)",
+    "rgba(0, 0, 0, 0)",
+    "0px",
+    "none"
+  ],
+  [
+    "base-designer__material-and-prompt-section base-designer__material-and-prompt-section--fixed",
+    {
+      "x": 511,
+      "y": 265,
+      "width": 974,
+      "height": 104,
+      "top": 265,
+      "right": 1485,
+      "bottom": 369,
+      "left": 511
+    },
+    "14px / 22.4px \"PingFang SC\", arial, tahoma, \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+    "rgb(249, 251, 252)",
+    "rgba(0, 0, 0, 0)",
+    "0px",
+    "none"
+  ],
+  [
+    "base-designer__detail-section",
+    {
+      "x": 511,
+      "y": 265,
+      "width": 974,
+      "height": 152,
+      "top": 265,
+      "right": 1485,
+      "bottom": 417,
+      "left": 511
+    },
+    "14px / 22.4px \"PingFang SC\", arial, tahoma, \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+    "rgb(249, 251, 252)",
+    "rgba(0, 0, 0, 0)",
+    "0px",
+    "none"
+  ],
+  [
+    "base-designer__inner-section",
+    {
+      "x": 495,
+      "y": 249,
+      "width": 1006,
+      "height": 184,
+      "top": 249,
+      "right": 1501,
+      "bottom": 433,
+      "left": 495
+    },
+    "14px / 22.4px \"PingFang SC\", arial, tahoma, \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+    "rgb(249, 251, 252)",
+    "rgba(0, 0, 0, 0)",
+    "0px",
+    "none"
+  ],
+  [
+    "base-designer__main-section vertical",
+    {
+      "x": 494,
+      "y": 248,
+      "width": 1008,
+      "height": 186,
+      "top": 248,
+      "right": 1502,
+      "bottom": 434,
+      "left": 494
+    },
+    "14px / 22.4px \"PingFang SC\", arial, tahoma, \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+    "rgb(249, 251, 252)",
+    "rgba(31, 33, 36, 0.8)",
+    "20px",
+    "blur(48px)"
+  ],
+  [
+    "designer__wrapper",
+    {
+      "x": 494,
+      "y": 248,
+      "width": 1008,
+      "height": 186,
+      "top": 248,
+      "right": 1502,
+      "bottom": 434,
+      "left": 494
+    },
+    "14px / 22.4px \"PingFang SC\", arial, tahoma, \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+    "rgb(249, 251, 252)",
+    "rgba(0, 0, 0, 0)",
+    "0px",
+    "none"
+  ],
+  [
+    "designer-and-tools__wrapper fixed-height",
+    {
+      "x": 494,
+      "y": 248,
+      "width": 1008,
+      "height": 186,
+      "top": 248,
+      "right": 1502,
+      "bottom": 434,
+      "left": 494
+    },
+    "14px / 22.4px \"PingFang SC\", arial, tahoma, \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+    "rgb(249, 251, 252)",
+    "rgba(0, 0, 0, 0)",
+    "0px",
+    "none"
+  ]
+]

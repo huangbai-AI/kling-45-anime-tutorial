@@ -1,0 +1,9 @@
+numpy
+scipy
+Pillow
+opencv-python
+soundfile
+pyloudnorm
+praat-parselmouth
+reportlab
+PyMuPDF

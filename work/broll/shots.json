@@ -1,0 +1,560 @@
+[
+  {
+    "id": "open",
+    "start": 0.0,
+    "duration": 3.2666666666666666,
+    "cue": [],
+    "purpose": "冰火争钻，分镜与实片对应",
+    "mode": "案例原片剪辑",
+    "presentation": "全幅配画",
+    "presentationReason": "冰火争钻，分镜与实片对应",
+    "focus": "冰火争钻，分镜与实片对应",
+    "camera": "横版保留全宽与分镜或跟焦等比裁切",
+    "safeArea": "字幕在画面高度82%附近，重点在上方",
+    "source": [
+      "ice",
+      37.98
+    ],
+    "sourceAspect": "1888x1072",
+    "success": "冰火争钻，分镜与实片对应，字幕不遮挡关键位置",
+    "file": "outputs/broll/open.mp4"
+  },
+  {
+    "id": "hook",
+    "start": 3.2666666666666666,
+    "duration": 2.066666666666667,
+    "cue": [
+      "千万别随便用 AI 做动漫"
+    ],
+    "purpose": "巨锅压下，搭配原始分镜",
+    "mode": "案例原片剪辑",
+    "presentation": "全幅配画",
+    "presentationReason": "巨锅压下，搭配原始分镜",
+    "focus": "巨锅压下，搭配原始分镜",
+    "camera": "横版保留全宽与分镜或跟焦等比裁切",
+    "safeArea": "字幕在画面高度82%附近，重点在上方",
+    "source": [
+      "boss",
+      21.93
+    ],
+    "sourceAspect": "1888x1072",
+    "success": "巨锅压下，搭配原始分镜，字幕不遮挡关键位置",
+    "file": "outputs/broll/hook.mp4"
+  },
+  {
+    "id": "good",
+    "start": 5.333333333333333,
+    "duration": 3.1666666666666665,
+    "cue": [
+      "做对了 效果就像",
+      "专业工作室出来的番剧"
+    ],
+    "purpose": "打斗冲击与火焰",
+    "mode": "案例原片剪辑",
+    "presentation": "全幅配画",
+    "presentationReason": "打斗冲击与火焰",
+    "focus": "打斗冲击与火焰",
+    "camera": "横版保留全宽与分镜或跟焦等比裁切",
+    "safeArea": "字幕在画面高度82%附近，重点在上方",
+    "source": [
+      "ice",
+      27.02
+    ],
+    "sourceAspect": "1888x1072",
+    "success": "打斗冲击与火焰，字幕不遮挡关键位置",
+    "file": "outputs/broll/good.mp4"
+  },
+  {
+    "id": "slop",
+    "start": 8.5,
+    "duration": 3.7,
+    "cue": [
+      "但方法不对",
+      "出来的就是",
+      "一眼假的塑料漫剧感"
+    ],
+    "purpose": "反例快切",
+    "mode": "配画动效与包装",
+    "presentation": "全幅配画",
+    "presentationReason": "反例快切",
+    "focus": "反例快切",
+    "camera": "等比重构，主体居中，操作联动",
+    "safeArea": "字幕在画面高度82%附近，重点在上方",
+    "source": "work/broll/raw 或原人物照",
+    "sourceAspect": "3:4合成",
+    "success": "反例快切，字幕不遮挡关键位置",
+    "file": "outputs/broll/slop.mp4"
+  },
+  {
+    "id": "A4",
+    "start": 12.2,
+    "duration": 3.033333333333333,
+    "cue": [
+      "想一个人做出",
+      "工作室质感的动漫",
+      "其实就三步"
+    ],
+    "purpose": "本人出镜承诺",
+    "mode": "口播静帧",
+    "presentation": "本人",
+    "presentationReason": "本人出镜承诺",
+    "focus": "本人出镜承诺",
+    "camera": "等比重构，主体居中，操作联动",
+    "safeArea": "字幕在画面高度82%附近，重点在上方",
+    "source": "work/broll/raw 或原人物照",
+    "sourceAspect": "3:4合成",
+    "success": "本人出镜承诺，字幕不遮挡关键位置",
+    "file": "outputs/黄白静帧.png"
+  },
+  {
+    "id": "步骤1",
+    "start": 15.233333333333333,
+    "duration": 0.3333333333333333,
+    "cue": [
+      "其实就三步"
+    ],
+    "purpose": "真人叠加三步标题",
+    "mode": "配画动效与包装",
+    "presentation": "本人",
+    "presentationReason": "真人叠加三步标题",
+    "focus": "真人叠加三步标题",
+    "camera": "等比重构，主体居中，操作联动",
+    "safeArea": "字幕在画面高度82%附近，重点在上方",
+    "source": "work/broll/raw 或原人物照",
+    "sourceAspect": "3:4合成",
+    "success": "真人叠加三步标题，字幕不遮挡关键位置",
+    "file": "outputs/broll/步骤1.png"
+  },
+  {
+    "id": "步骤2",
+    "start": 15.566666666666666,
+    "duration": 0.3333333333333333,
+    "cue": [
+      "其实就三步"
+    ],
+    "purpose": "真人叠加三步标题",
+    "mode": "配画动效与包装",
+    "presentation": "本人",
+    "presentationReason": "真人叠加三步标题",
+    "focus": "真人叠加三步标题",
+    "camera": "等比重构，主体居中，操作联动",
+    "safeArea": "字幕在画面高度82%附近，重点在上方",
+    "source": "work/broll/raw 或原人物照",
+    "sourceAspect": "3:4合成",
+    "success": "真人叠加三步标题，字幕不遮挡关键位置",
+    "file": "outputs/broll/步骤2.png"
+  },
+  {
+    "id": "步骤3",
+    "start": 15.9,
+    "duration": 2.3666666666666667,
+    "cue": [
+      "其实就三步",
+      "让我来 1 分钟教会你"
+    ],
+    "purpose": "真人叠加三步标题",
+    "mode": "配画动效与包装",
+    "presentation": "本人",
+    "presentationReason": "真人叠加三步标题",
+    "focus": "真人叠加三步标题",
+    "camera": "等比重构，主体居中，操作联动",
+    "safeArea": "字幕在画面高度82%附近，重点在上方",
+    "source": "work/broll/raw 或原人物照",
+    "sourceAspect": "3:4合成",
+    "success": "真人叠加三步标题，字幕不遮挡关键位置",
+    "file": "outputs/broll/步骤3.png"
+  },
+  {
+    "id": "A8",
+    "start": 18.266666666666666,
+    "duration": 3.033333333333333,
+    "cue": [
+      "我是黄白",
+      "一个很会玩 AI 的设计师"
+    ],
+    "purpose": "本人自我介绍",
+    "mode": "口播静帧",
+    "presentation": "本人",
+    "presentationReason": "本人自我介绍",
+    "focus": "本人自我介绍",
+    "camera": "等比重构，主体居中，操作联动",
+    "safeArea": "字幕在画面高度82%附近，重点在上方",
+    "source": "work/broll/raw 或原人物照",
+    "sourceAspect": "3:4合成",
+    "success": "本人自我介绍，字幕不遮挡关键位置",
+    "file": "outputs/黄白静帧.png"
+  },
+  {
+    "id": "bad",
+    "start": 21.3,
+    "duration": 3.5,
+    "cue": [
+      "千万别直接写动漫风",
+      "出来的全是油腻的 AI 脸"
+    ],
+    "purpose": "放大反例脸，划掉笼统提示词",
+    "mode": "配画动效与包装",
+    "presentation": "全幅配画",
+    "presentationReason": "放大反例脸，划掉笼统提示词",
+    "focus": "放大反例脸，划掉笼统提示词",
+    "camera": "等比重构，主体居中，操作联动",
+    "safeArea": "字幕在画面高度82%附近，重点在上方",
+    "source": "work/broll/raw 或原人物照",
+    "sourceAspect": "3:4合成",
+    "success": "放大反例脸，划掉笼统提示词，字幕不遮挡关键位置",
+    "file": "outputs/broll/bad.mp4"
+  },
+  {
+    "id": "ink",
+    "start": 24.8,
+    "duration": 3.8666666666666667,
+    "cue": [
+      "你得把线条、光影、色彩",
+      "全都用提示词定住"
+    ],
+    "purpose": "圈出线条光影与色彩",
+    "mode": "配画动效与包装",
+    "presentation": "全幅配画",
+    "presentationReason": "圈出线条光影与色彩",
+    "focus": "圈出线条光影与色彩",
+    "camera": "等比重构，主体居中，操作联动",
+    "safeArea": "字幕在画面高度82%附近，重点在上方",
+    "source": "work/broll/raw 或原人物照",
+    "sourceAspect": "3:4合成",
+    "success": "圈出线条光影与色彩，字幕不遮挡关键位置",
+    "file": "outputs/broll/ink.mp4"
+  },
+  {
+    "id": "style",
+    "start": 28.666666666666668,
+    "duration": 3.2333333333333334,
+    "cue": [
+      "我也整理了七套",
+      "热门风格提示词",
+      "你可以直接复用"
+    ],
+    "purpose": "浏览飞书七套真实风格卡",
+    "mode": "配画动效与包装",
+    "presentation": "全幅配画",
+    "presentationReason": "浏览飞书七套真实风格卡",
+    "focus": "浏览飞书七套真实风格卡",
+    "camera": "等比重构，主体居中，操作联动",
+    "safeArea": "字幕在画面高度82%附近，重点在上方",
+    "source": "work/broll/raw 或原人物照",
+    "sourceAspect": "3:4合成",
+    "success": "浏览飞书七套真实风格卡，字幕不遮挡关键位置",
+    "file": "outputs/broll/style.mp4"
+  },
+  {
+    "id": "models",
+    "start": 31.9,
+    "duration": 4.833333333333333,
+    "cue": [
+      "其实现在主流生图模型",
+      "套上刚才的风格词",
+      "都能做出你要的画风"
+    ],
+    "purpose": "三种模型对比",
+    "mode": "配画动效与包装",
+    "presentation": "全幅配画",
+    "presentationReason": "三种模型对比",
+    "focus": "三种模型对比",
+    "camera": "等比重构，主体居中，操作联动",
+    "safeArea": "字幕在画面高度82%附近，重点在上方",
+    "source": "work/broll/raw 或原人物照",
+    "sourceAspect": "3:4合成",
+    "success": "三种模型对比，字幕不遮挡关键位置",
+    "file": "outputs/broll/models.mp4"
+  },
+  {
+    "id": "U1",
+    "start": 36.733333333333334,
+    "duration": 6.1,
+    "cue": [
+      "但真正决定画面质感的",
+      "是视频模型",
+      "其中动画效果最好的",
+      "就是刚发布",
+      "Kling 4.5"
+    ],
+    "purpose": "选中 Kling 4.5 Preview",
+    "mode": "官网界面代码示意",
+    "presentation": "全幅配画",
+    "presentationReason": "选中 Kling 4.5 Preview",
+    "focus": "选中 Kling 4.5 Preview",
+    "camera": "等比重构，主体居中，操作联动",
+    "safeArea": "字幕在画面高度82%附近，重点在上方",
+    "source": "work/ui",
+    "sourceAspect": "3:4合成",
+    "success": "选中 Kling 4.5 Preview，字幕不遮挡关键位置",
+    "file": "outputs/broll/U1.mp4"
+  },
+  {
+    "id": "preview",
+    "start": 42.833333333333336,
+    "duration": 0.9,
+    "cue": [
+      "Kling 4.5"
+    ],
+    "purpose": "直接看动作结果",
+    "mode": "案例原片剪辑",
+    "presentation": "全幅配画",
+    "presentationReason": "直接看动作结果",
+    "focus": "直接看动作结果",
+    "camera": "横版保留全宽与分镜或跟焦等比裁切",
+    "safeArea": "字幕在画面高度82%附近，重点在上方",
+    "source": [
+      "boss",
+      2.15
+    ],
+    "sourceAspect": "1888x1072",
+    "success": "直接看动作结果，字幕不遮挡关键位置",
+    "file": "outputs/broll/preview.mp4"
+  },
+  {
+    "id": "compare",
+    "start": 43.733333333333334,
+    "duration": 4.766666666666667,
+    "cue": [
+      "其画风一致性保持的特别好",
+      "全程都不会出现",
+      "画风突变的情况"
+    ],
+    "purpose": "《这个锅我不背》开场和后段对照",
+    "mode": "案例原片剪辑",
+    "presentation": "全幅配画",
+    "presentationReason": "《这个锅我不背》开场和后段对照",
+    "focus": "《这个锅我不背》开场和后段对照",
+    "camera": "横版保留全宽与分镜或跟焦等比裁切",
+    "safeArea": "字幕在画面高度82%附近，重点在上方",
+    "source": [
+      "boss",
+      0.12
+    ],
+    "sourceAspect": "1888x1072",
+    "success": "《这个锅我不背》开场和后段对照，字幕不遮挡关键位置",
+    "file": "outputs/broll/compare.mp4"
+  },
+  {
+    "id": "fight",
+    "start": 48.5,
+    "duration": 6.066666666666666,
+    "cue": [
+      "并且特别擅长高速打斗",
+      "大场面运镜",
+      "还支持最长45秒音画同出"
+    ],
+    "purpose": "高速打斗与45秒原声",
+    "mode": "案例原片剪辑",
+    "presentation": "全幅配画",
+    "presentationReason": "高速打斗与45秒原声",
+    "focus": "高速打斗与45秒原声",
+    "camera": "横版保留全宽与分镜或跟焦等比裁切",
+    "safeArea": "字幕在画面高度82%附近，重点在上方",
+    "source": [
+      "ice",
+      11.12
+    ],
+    "sourceAspect": "1888x1072",
+    "success": "高速打斗与45秒原声，字幕不遮挡关键位置",
+    "file": "outputs/broll/fight.mp4"
+  },
+  {
+    "id": "U2",
+    "start": 54.56666666666667,
+    "duration": 7.433333333333334,
+    "cue": [
+      "这里有一个生成的技巧",
+      "可以先选择这个样片模式",
+      "先生成看效果",
+      "满意了再出1080p正片"
+    ],
+    "purpose": "从480p样片到1080p",
+    "mode": "官网界面代码示意",
+    "presentation": "全幅配画",
+    "presentationReason": "从480p样片到1080p",
+    "focus": "从480p样片到1080p",
+    "camera": "等比重构，主体居中，操作联动",
+    "safeArea": "字幕在画面高度82%附近，重点在上方",
+    "source": "work/ui",
+    "sourceAspect": "3:4合成",
+    "success": "从480p样片到1080p，字幕不遮挡关键位置",
+    "file": "outputs/broll/U2.mp4"
+  },
+  {
+    "id": "U3",
+    "start": 62.0,
+    "duration": 5.2,
+    "cue": [
+      "4.5 Preview",
+      "目前只能选择首尾帧",
+      "但我也探索出了",
+      "参考图的隐藏玩法"
+    ],
+    "purpose": "点选首尾帧入口",
+    "mode": "官网界面代码示意",
+    "presentation": "全幅配画",
+    "presentationReason": "点选首尾帧入口",
+    "focus": "点选首尾帧入口",
+    "camera": "等比重构，主体居中，操作联动",
+    "safeArea": "字幕在画面高度82%附近，重点在上方",
+    "source": "work/ui",
+    "sourceAspect": "3:4合成",
+    "success": "点选首尾帧入口，字幕不遮挡关键位置",
+    "file": "outputs/broll/U3.mp4"
+  },
+  {
+    "id": "puzzle",
+    "start": 67.2,
+    "duration": 4.433333333333334,
+    "cue": [
+      "可以把设定图和首帧分镜",
+      "拼进同一张首帧参考图里上传"
+    ],
+    "purpose": "设定图与首帧拼合，再落入首帧入口",
+    "mode": "配画动效与包装",
+    "presentation": "全幅配画",
+    "presentationReason": "设定图与首帧拼合，再落入首帧入口",
+    "focus": "设定图与首帧拼合，再落入首帧入口",
+    "camera": "等比重构，主体居中，操作联动",
+    "safeArea": "字幕在画面高度82%附近，重点在上方",
+    "source": "work/broll/raw 或原人物照",
+    "sourceAspect": "3:4合成",
+    "success": "设定图与首帧拼合，再落入首帧入口，字幕不遮挡关键位置",
+    "file": "outputs/broll/puzzle.mp4"
+  },
+  {
+    "id": "result",
+    "start": 71.63333333333334,
+    "duration": 1.7666666666666666,
+    "cue": [
+      "就能生成这样视频效果了"
+    ],
+    "purpose": "拼图对应开场原片",
+    "mode": "案例原片剪辑",
+    "presentation": "全幅配画",
+    "presentationReason": "拼图对应开场原片",
+    "focus": "拼图对应开场原片",
+    "camera": "横版保留全宽与分镜或跟焦等比裁切",
+    "safeArea": "字幕在画面高度82%附近，重点在上方",
+    "source": [
+      "ice",
+      0.03
+    ],
+    "sourceAspect": "1888x1072",
+    "success": "拼图对应开场原片，字幕不遮挡关键位置",
+    "file": "outputs/broll/result.mp4"
+  },
+  {
+    "id": "U4",
+    "start": 73.4,
+    "duration": 9.666666666666666,
+    "cue": [
+      "提示词里可以说明元素的作用",
+      "而对于战斗戏",
+      "可以写明白动作的时间线",
+      "其中加入「高速运动残影」",
+      "「黑白冲击帧」这些词"
+    ],
+    "purpose": "指明图片用途与动作时间线，强调残影和冲击帧",
+    "mode": "官网界面代码示意",
+    "presentation": "全幅配画",
+    "presentationReason": "指明图片用途与动作时间线，强调残影和冲击帧",
+    "focus": "指明图片用途与动作时间线，强调残影和冲击帧",
+    "camera": "等比重构，主体居中，操作联动",
+    "safeArea": "字幕在画面高度82%附近，重点在上方",
+    "source": "work/ui",
+    "sourceAspect": "3:4合成",
+    "success": "指明图片用途与动作时间线，强调残影和冲击帧，字幕不遮挡关键位置",
+    "file": "outputs/broll/U4.mp4"
+  },
+  {
+    "id": "impact",
+    "start": 83.06666666666666,
+    "duration": 1.5666666666666667,
+    "cue": [
+      "就会很有张力了"
+    ],
+    "purpose": "冲击瞬间回到原片",
+    "mode": "案例原片剪辑",
+    "presentation": "全幅配画",
+    "presentationReason": "冲击瞬间回到原片",
+    "focus": "冲击瞬间回到原片",
+    "camera": "横版保留全宽与分镜或跟焦等比裁切",
+    "safeArea": "字幕在画面高度82%附近，重点在上方",
+    "source": [
+      "ice",
+      9.79
+    ],
+    "sourceAspect": "1888x1072",
+    "success": "冲击瞬间回到原片，字幕不遮挡关键位置",
+    "file": "outputs/broll/impact.mp4"
+  },
+  {
+    "id": "book",
+    "start": 84.63333333333334,
+    "duration": 4.133333333333334,
+    "cue": [
+      "老规矩",
+      "本期视频中的案例",
+      "我都放文档里了",
+      "需要的自取"
+    ],
+    "purpose": "滚动展示本地案例与提示词文档",
+    "mode": "配画动效与包装",
+    "presentation": "全幅配画",
+    "presentationReason": "滚动展示本地案例与提示词文档",
+    "focus": "滚动展示本地案例与提示词文档",
+    "camera": "等比重构，主体居中，操作联动",
+    "safeArea": "字幕在画面高度82%附近，重点在上方",
+    "source": "work/broll/raw 或原人物照",
+    "sourceAspect": "3:4合成",
+    "success": "滚动展示本地案例与提示词文档，字幕不遮挡关键位置",
+    "file": "outputs/broll/book.mp4"
+  },
+  {
+    "id": "A24",
+    "start": 88.76666666666667,
+    "duration": 7.1,
+    "cue": [
+      "我是黄白",
+      "专注于轻松有趣的方式",
+      "讲解专业前沿的 AI 玩法",
+      "我们下期再见"
+    ],
+    "purpose": "本人告别",
+    "mode": "口播静帧",
+    "presentation": "本人",
+    "presentationReason": "本人告别",
+    "focus": "本人告别",
+    "camera": "等比重构，主体居中，操作联动",
+    "safeArea": "字幕在画面高度82%附近，重点在上方",
+    "source": "work/broll/raw 或原人物照",
+    "sourceAspect": "3:4合成",
+    "success": "本人告别，字幕不遮挡关键位置",
+    "file": "outputs/黄白静帧.png"
+  },
+  {
+    "id": "close",
+    "start": 95.86666666666666,
+    "duration": 3.2,
+    "cue": [
+      "关注我",
+      "主页更多 AI 玩法"
+    ],
+    "purpose": "看社畜反击，最后定格",
+    "mode": "案例原片剪辑",
+    "presentation": "全幅配画",
+    "presentationReason": "看社畜反击，最后定格",
+    "focus": "看社畜反击，最后定格",
+    "camera": "横版保留全宽与分镜或跟焦等比裁切",
+    "safeArea": "字幕在画面高度82%附近，重点在上方",
+    "source": [
+      "boss",
+      26.72
+    ],
+    "sourceAspect": "1888x1072",
+    "success": "看社畜反击，最后定格，字幕不遮挡关键位置",
+    "file": "outputs/broll/close.mp4"
+  }
+]

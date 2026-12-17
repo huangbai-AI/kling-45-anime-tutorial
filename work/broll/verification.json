@@ -1,0 +1,440 @@
+{
+  "export": [
+    {
+      "codec_name": "hevc",
+      "codec_type": "video",
+      "width": 720,
+      "height": 960,
+      "avg_frame_rate": "30/1",
+      "duration": "99.066667",
+      "nb_frames": "2972"
+    },
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "avg_frame_rate": "0/0",
+      "duration": "99.050667",
+      "nb_frames": "4646"
+    }
+  ],
+  "review": {
+    "source_sha256": "15bbacde2645d616b00e466c4bafd848e4f612f4708dd40b51dcfb7a306f7435",
+    "reviewer": "独立复核 / review",
+    "independent": true,
+    "full_playback_completed": false,
+    "checks": {
+      "safe_area_during_motion": "pending",
+      "subject_and_contrast": "passed",
+      "normal_aspect_ratio": "passed",
+      "phone_readability": "passed",
+      "script_and_footage_match": "passed",
+      "original_motion_style": "pending",
+      "continuity_and_fluid_motion": "pending",
+      "audio_and_required_deliverables": "pending"
+    },
+    "findings": [
+      "8.50–12.20 秒字幕移至上方，避开脸部。",
+      "43.73–48.50 秒字幕位于分屏交界，未挡脸。",
+      "片尾对白微弱，关注我清楚。",
+      "字幕增大后抽查未发现截字或新遮挡。"
+    ],
+    "checked_times": [
+      0.0,
+      0.167,
+      3.2,
+      3.433,
+      4.3,
+      5.267,
+      5.5,
+      6.067,
+      7.633,
+      8.433,
+      8.667,
+      9.067,
+      10.0,
+      11.267,
+      12.133,
+      12.367,
+      12.733,
+      14.033,
+      15.167,
+      15.367,
+      15.5,
+      15.7,
+      15.833,
+      16.067,
+      17.233,
+      18.2,
+      18.433,
+      18.667,
+      20.2,
+      21.233,
+      21.467,
+      22.133,
+      23.867,
+      24.733,
+      24.967,
+      26.0,
+      27.933,
+      28.6,
+      28.833,
+      29.2,
+      30.267,
+      31.367,
+      31.833,
+      32.067,
+      32.8,
+      34.433,
+      35.933,
+      36.667,
+      36.9,
+      37.633,
+      39.2,
+      40.6,
+      41.933,
+      42.767,
+      43.0,
+      43.1,
+      43.667,
+      43.9,
+      44.833,
+      46.533,
+      47.833,
+      48.433,
+      48.667,
+      49.567,
+      51.2,
+      53.167,
+      54.5,
+      54.733,
+      55.367,
+      57.167,
+      58.933,
+      60.833,
+      61.933,
+      62.167,
+      62.533,
+      63.867,
+      65.167,
+      66.433,
+      67.133,
+      67.367,
+      68.233,
+      70.467,
+      71.567,
+      71.8,
+      72.533,
+      73.333,
+      73.567,
+      74.467,
+      76.133,
+      77.733,
+      80.0,
+      82.133,
+      83.0,
+      83.233,
+      83.867,
+      84.567,
+      84.8,
+      85.033,
+      86.067,
+      87.267,
+      88.267,
+      88.7,
+      88.933,
+      89.2,
+      90.633,
+      92.833,
+      94.933,
+      95.8,
+      96.033,
+      96.267,
+      97.7,
+      99.0,
+      99.033
+    ],
+    "verdict": "pending",
+    "coverage": "限定复检字幕与尾部声音。2972帧完整解码，抽查113处，94秒至结束回听。未实时完整连播。截图见 work/review/recut0.jpg 至 recut5.jpg。",
+    "correction_review": "passed"
+  },
+  "clips": {
+    "open": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1440,
+        "height": 1920,
+        "avg_frame_rate": "30/1",
+        "duration": "3.266667",
+        "nb_frames": "98"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "avg_frame_rate": "0/0",
+        "duration": "3.266667",
+        "nb_frames": "142"
+      }
+    ],
+    "hook": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1440,
+        "height": 1920,
+        "avg_frame_rate": "30/1",
+        "duration": "2.066667",
+        "nb_frames": "62"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "avg_frame_rate": "0/0",
+        "duration": "2.066667",
+        "nb_frames": "91"
+      }
+    ],
+    "good": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1440,
+        "height": 1920,
+        "avg_frame_rate": "30/1",
+        "duration": "3.166667",
+        "nb_frames": "95"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "avg_frame_rate": "0/0",
+        "duration": "3.166667",
+        "nb_frames": "138"
+      }
+    ],
+    "slop": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1440,
+        "height": 1920,
+        "avg_frame_rate": "30/1",
+        "duration": "3.700000",
+        "nb_frames": "111"
+      }
+    ],
+    "bad": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1440,
+        "height": 1920,
+        "avg_frame_rate": "30/1",
+        "duration": "3.500000",
+        "nb_frames": "105"
+      }
+    ],
+    "ink": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1440,
+        "height": 1920,
+        "avg_frame_rate": "30/1",
+        "duration": "3.866667",
+        "nb_frames": "116"
+      }
+    ],
+    "style": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1440,
+        "height": 1920,
+        "avg_frame_rate": "30/1",
+        "duration": "3.233333",
+        "nb_frames": "97"
+      }
+    ],
+    "models": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1440,
+        "height": 1920,
+        "avg_frame_rate": "30/1",
+        "duration": "4.833333",
+        "nb_frames": "145"
+      }
+    ],
+    "U1": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1440,
+        "height": 1920,
+        "avg_frame_rate": "30/1",
+        "duration": "6.100000",
+        "nb_frames": "183"
+      }
+    ],
+    "preview": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1440,
+        "height": 1920,
+        "avg_frame_rate": "30/1",
+        "duration": "0.900000",
+        "nb_frames": "27"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "avg_frame_rate": "0/0",
+        "duration": "0.900000",
+        "nb_frames": "40"
+      }
+    ],
+    "compare": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1440,
+        "height": 1920,
+        "avg_frame_rate": "30/1",
+        "duration": "4.766667",
+        "nb_frames": "143"
+      }
+    ],
+    "fight": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1440,
+        "height": 1920,
+        "avg_frame_rate": "30/1",
+        "duration": "6.066667",
+        "nb_frames": "182"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "avg_frame_rate": "0/0",
+        "duration": "6.066667",
+        "nb_frames": "263"
+      }
+    ],
+    "U2": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1440,
+        "height": 1920,
+        "avg_frame_rate": "30/1",
+        "duration": "7.433333",
+        "nb_frames": "223"
+      }
+    ],
+    "U3": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1440,
+        "height": 1920,
+        "avg_frame_rate": "30/1",
+        "duration": "5.200000",
+        "nb_frames": "156"
+      }
+    ],
+    "puzzle": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1440,
+        "height": 1920,
+        "avg_frame_rate": "30/1",
+        "duration": "4.433333",
+        "nb_frames": "133"
+      }
+    ],
+    "result": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1440,
+        "height": 1920,
+        "avg_frame_rate": "30/1",
+        "duration": "1.766667",
+        "nb_frames": "53"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "avg_frame_rate": "0/0",
+        "duration": "1.766667",
+        "nb_frames": "78"
+      }
+    ],
+    "U4": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1440,
+        "height": 1920,
+        "avg_frame_rate": "30/1",
+        "duration": "9.666667",
+        "nb_frames": "290"
+      }
+    ],
+    "impact": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1440,
+        "height": 1920,
+        "avg_frame_rate": "30/1",
+        "duration": "1.566667",
+        "nb_frames": "47"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "avg_frame_rate": "0/0",
+        "duration": "1.566667",
+        "nb_frames": "69"
+      }
+    ],
+    "book": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1440,
+        "height": 1920,
+        "avg_frame_rate": "30/1",
+        "duration": "4.133333",
+        "nb_frames": "124"
+      }
+    ],
+    "close": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1440,
+        "height": 1920,
+        "avg_frame_rate": "30/1",
+        "duration": "3.200000",
+        "nb_frames": "96"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "avg_frame_rate": "0/0",
+        "duration": "3.200000",
+        "nb_frames": "139"
+      }
+    ]
+  },
+  "sound": "音频峰值 -1.6 dB，未检出超过 0.55 秒静音",
+  "black": "未发现连续黑帧。静止处为口播照片、界面等待阅读和结尾定格。"
+}

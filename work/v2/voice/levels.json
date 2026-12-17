@@ -1,0 +1,268 @@
+[
+  {
+    "id": 1,
+    "file": "clips/01.wav",
+    "source": "1/raw.wav",
+    "frames": 131,
+    "duration": 2.183333333333333,
+    "lufs": -19.6,
+    "peak": -3.6,
+    "hz": [
+      117,
+      138,
+      236
+    ]
+  },
+  {
+    "id": 2,
+    "file": "clips/02.wav",
+    "source": "1/raw.wav",
+    "frames": 185,
+    "duration": 3.0833333333333335,
+    "lufs": -19.6,
+    "peak": -1.0,
+    "hz": [
+      118,
+      158,
+      230
+    ]
+  },
+  {
+    "id": 3,
+    "file": "clips/03.wav",
+    "source": "1/raw.wav",
+    "frames": 234,
+    "duration": 3.9,
+    "lufs": -19.6,
+    "peak": -1.0,
+    "hz": [
+      103,
+      132,
+      211
+    ]
+  },
+  {
+    "id": 4,
+    "file": "clips/04.wav",
+    "source": "2/raw.wav",
+    "frames": 333,
+    "duration": 5.55,
+    "lufs": -19.6,
+    "peak": -1.0,
+    "hz": [
+      108,
+      170,
+      237
+    ]
+  },
+  {
+    "id": 5,
+    "file": "clips/05.wav",
+    "source": "real007.wav",
+    "frames": 123,
+    "duration": 2.05,
+    "lufs": -19.6,
+    "peak": -1.9,
+    "hz": [
+      115,
+      154,
+      209
+    ]
+  },
+  {
+    "id": 6,
+    "file": "clips/06.wav",
+    "source": "3/raw.wav",
+    "frames": 235,
+    "duration": 3.9166666666666665,
+    "lufs": -19.6,
+    "peak": -2.0,
+    "hz": [
+      113,
+      156,
+      229
+    ]
+  },
+  {
+    "id": 7,
+    "file": "clips/07.wav",
+    "source": "3/raw.wav",
+    "frames": 244,
+    "duration": 4.066666666666666,
+    "lufs": -19.6,
+    "peak": -3.7,
+    "hz": [
+      109,
+      160,
+      235
+    ]
+  },
+  {
+    "id": 8,
+    "file": "clips/08.wav",
+    "source": "3/raw.wav",
+    "frames": 219,
+    "duration": 3.65,
+    "lufs": -19.6,
+    "peak": -1.1,
+    "hz": [
+      122,
+      158,
+      219
+    ]
+  },
+  {
+    "id": 9,
+    "file": "clips/09.wav",
+    "source": "4/raw.wav",
+    "frames": 351,
+    "duration": 5.85,
+    "lufs": -19.6,
+    "peak": -1.2,
+    "hz": [
+      109,
+      144,
+      222
+    ]
+  },
+  {
+    "id": 10,
+    "file": "clips/10.wav",
+    "source": "4/raw.wav",
+    "frames": 397,
+    "duration": 6.616666666666666,
+    "lufs": -19.6,
+    "peak": -1.7,
+    "hz": [
+      105,
+      155,
+      258
+    ]
+  },
+  {
+    "id": 11,
+    "file": "clips/11.wav",
+    "source": "5/raw.wav",
+    "frames": 304,
+    "duration": 5.066666666666666,
+    "lufs": -19.6,
+    "peak": -1.3,
+    "hz": [
+      119,
+      176,
+      236
+    ]
+  },
+  {
+    "id": 12,
+    "file": "clips/12.wav",
+    "source": "5/raw.wav",
+    "frames": 392,
+    "duration": 6.533333333333333,
+    "lufs": -19.6,
+    "peak": -1.0,
+    "hz": [
+      118,
+      150,
+      241
+    ]
+  },
+  {
+    "id": 13,
+    "file": "clips/13.wav",
+    "source": "6/raw.wav",
+    "frames": 483,
+    "duration": 8.05,
+    "lufs": -19.6,
+    "peak": -1.1,
+    "hz": [
+      116,
+      146,
+      245
+    ]
+  },
+  {
+    "id": 14,
+    "file": "clips/14.wav",
+    "source": "7/raw.wav",
+    "frames": 351,
+    "duration": 5.85,
+    "lufs": -19.6,
+    "peak": -1.9,
+    "hz": [
+      113,
+      160,
+      232
+    ]
+  },
+  {
+    "id": 15,
+    "file": "clips/15.wav",
+    "source": "7/raw.wav",
+    "frames": 457,
+    "duration": 7.616666666666666,
+    "lufs": -19.6,
+    "peak": -1.4,
+    "hz": [
+      123,
+      177,
+      246
+    ]
+  },
+  {
+    "id": 16,
+    "file": "clips/16.wav",
+    "source": "8/raw.wav",
+    "frames": 608,
+    "duration": 10.133333333333333,
+    "lufs": -19.6,
+    "peak": -1.0,
+    "hz": [
+      117,
+      167,
+      226
+    ]
+  },
+  {
+    "id": 17,
+    "file": "clips/17.wav",
+    "source": "9/raw.wav",
+    "frames": 243,
+    "duration": 4.05,
+    "lufs": -19.6,
+    "peak": -1.2,
+    "hz": [
+      119,
+      152,
+      189
+    ]
+  },
+  {
+    "id": 18,
+    "file": "clips/18.wav",
+    "source": "9/raw.wav",
+    "frames": 398,
+    "duration": 6.633333333333334,
+    "lufs": -19.6,
+    "peak": -1.0,
+    "hz": [
+      110,
+      141,
+      211
+    ]
+  },
+  {
+    "id": 19,
+    "file": "clips/19.wav",
+    "source": "10/raw.wav",
+    "frames": 143,
+    "duration": 2.3833333333333333,
+    "lufs": -19.6,
+    "peak": -1.1,
+    "hz": [
+      105,
+      126,
+      215
+    ]
+  }
+]

@@ -1,0 +1,87 @@
+{
+  "source": "可灵官网我的资产 > 创作素材 > 我收藏的，8 份中 4 条为本期相关动漫",
+  "engine": "Kling 4.5 Preview",
+  "note": "官网标称1080p，实测1888×1072。原片21.2秒眼镜特写，约21.4–21.7秒黑白冲击，原声双声道均值 -18.6 dB。另三条为480p样片。",
+  "files": [
+    {
+      "file": "冰火夺钻横屏-480p.mp4",
+      "sha256": "0b8283c64179449355a073bdaf0c47374d7caecfc2abc74aba4c8621a29f03c5",
+      "streams": [
+        {
+          "codec_name": "aac",
+          "sample_rate": "44100",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "45.022993"
+        },
+        {
+          "codec_name": "h264",
+          "width": 848,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "45.041667"
+        }
+      ]
+    },
+    {
+      "file": "冰火夺钻竖屏-480p.mp4",
+      "sha256": "6755241c8f528105d829811bb6226720ebd074797a57ec1e94f9b04fc3c3e40b",
+      "streams": [
+        {
+          "codec_name": "aac",
+          "sample_rate": "44100",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "45.022993"
+        },
+        {
+          "codec_name": "h264",
+          "width": 480,
+          "height": 848,
+          "avg_frame_rate": "24/1",
+          "duration": "45.041667"
+        }
+      ]
+    },
+    {
+      "file": "这个锅我不背-1080p.mp4",
+      "sha256": "6aa6d2886ca9207f26cf1a27614f5ed72a36869fcb9b833694b2178c292db0fe",
+      "streams": [
+        {
+          "codec_name": "aac",
+          "sample_rate": "44100",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "30.022993"
+        },
+        {
+          "codec_name": "h264",
+          "width": 1888,
+          "height": 1072,
+          "avg_frame_rate": "24/1",
+          "duration": "30.041667"
+        }
+      ]
+    },
+    {
+      "file": "雨夜魔法对决-480p.mp4",
+      "sha256": "a945fb2a87cc788df1036e1eac877fdd99ccdaf0746f89ca7d237af2b8ff65fb",
+      "streams": [
+        {
+          "codec_name": "aac",
+          "sample_rate": "44100",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "44.025011"
+        },
+        {
+          "codec_name": "h264",
+          "width": 848,
+          "height": 480,
+          "avg_frame_rate": "24/1",
+          "duration": "44.041667"
+        }
+      ]
+    }
+  ]
+}
